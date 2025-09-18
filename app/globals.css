@@ -1,0 +1,67 @@
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+
+  /* Primary Colors */
+  --primary: #00a0e9;
+  --primary-hover: #0088cc;
+
+  /* Secondary Colors */
+  --secondary: #e97e00;
+  --secondary-hover: #d17100;
+
+  /* Functional Colors */
+  --success: #00c853;
+  --success-hover: #00b34a;
+  --warning: #ffab00;
+  --warning-hover: #e69a00;
+  --danger: #ff3d00;
+  --danger-hover: #e03500;
+  --info: #00b0ff;
+  --info-hover: #009de6;
+
+  /* Neutral Colors */
+  --dark: #1e293b;
+  --dark-hover: #171f2c;
+  --light: #f8fafc;
+  --light-hover: #e9ebec;
+  --gray: #94a3b8;
+  --gray-hover: #8290a3;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.swal2-toast-success {
+  background-color: #00c853 !important;
+  color: #fff !important;
+}
+
+.swal2-toast-warning {
+  background-color: #ffab00 !important;
+  color: #fff !important;
+}
+
+.swal2-toast-danger {
+  background-color: #ff3d00 !important;
+  color: #fff !important;
+}
